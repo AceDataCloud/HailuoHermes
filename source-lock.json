@@ -1,0 +1,36 @@
+{
+  "canonical_repository": "https://github.com/AceDataCloud/AceDataCloudMediaHermes",
+  "canonical_commit": "ff678464d7ae4151b09c1dd36d47537afe33c250",
+  "generator": "scripts/export_service.py",
+  "service": "hailuo",
+  "consumer_repository": "https://github.com/AceDataCloud/HailuoHermes",
+  "canonical_contract": "services/hailuo.json",
+  "identity_map": {
+    "tool_prefix": [
+      "acedatacloud_hailuo",
+      "acedatacloud_single_hailuo"
+    ],
+    "toolset": [
+      "acedatacloud-hailuo",
+      "acedatacloud-single-hailuo"
+    ],
+    "native_image_provider": null
+  },
+  "transport_sha256": "f75e6955d8d90d1ae80ff4dea233c69b9cca62bea9814c543dfaea938dde537b",
+  "canonical_operation_sha256": "a066a9fe6a0457b6d054d29c9b2e54baa0432b6e12453135df098947d8142367",
+  "generated_files": {
+    "__init__.py": "befe7ccc20f9dc0cd05d3c62fe25f036ab59371a82de41ef4edbc581af803aa5",
+    "client.py": "f75e6955d8d90d1ae80ff4dea233c69b9cca62bea9814c543dfaea938dde537b",
+    "image_provider.py": "183dc1f72fa1905364466aa30da14d82c074d3484ee6a6a6a5b739a62342490c",
+    "services/hailuo.json": "3e911486846af802782ae92b6a120ce6320a6895fb58c930a8bfc6ceaef4d979",
+    "plugin.yaml": "67afe7b1745ce02cef6897659e273bf409ac6511cb019443a76b80f0d2bc6558",
+    "tests/test_contracts.py": "cfea22976154a3237ce2434c6d776c7545eb70b3a64c5317afe3e2b5c9699969",
+    "tests/test_registration.py": "d9388cae1cf0f9f643d164766a4943c9c631d14d0db4377f7ad9921868d6f6bc",
+    "tests/test_source_profile.py": "1e71f074b84924f5c56611e68cbc20edc002e1fc2c01142a29e05c0d8451a53a",
+    "scripts/check_runtime.py": "c8b416ffa841a38421ab7b7d8571b304280376acec4785262721b4b971148329",
+    "LICENSE": "72d30730d068e067be58878959bac2450f5a05f2b2e3c365cdc13a0181635c3c",
+    ".github/workflows/validate.yml": "04d08cd9a73d20ceb5b881f2f15feec73cf2c2ac0d1bde4e957fd6acfb19b5f1",
+    "README.md": "ffab3b63c12ff2764aaf0a8de28e774e9cf14e7199e150513ada4f1234bf450e",
+    "readme/README_zh_Hans.md": "40be0b06bf251c8550eaf97ef37155b379bc29f50f54c015b4a623127ea6e9ac"
+  }
+}
